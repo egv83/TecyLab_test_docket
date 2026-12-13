@@ -1,6 +1,6 @@
 name: Build image dotnet
 on:
-  workflow_dispatch:{}
+  workflow_dispatch: {}
 jobs:
   buils:
     name: build generate docker image
