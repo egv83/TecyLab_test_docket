@@ -2,7 +2,7 @@ name: Build image dotnet
 on:
   workflow_dispatch: {}
 jobs:
-  buils:
+  build:
     name: build generate docker image
     runs-on: ubuntu-latest
     steps:
