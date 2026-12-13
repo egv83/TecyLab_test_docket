@@ -11,4 +11,3 @@ jobs:
 
     - name: build dockerfile
       run: docker build -t mi-app:1.0.0 .
-
